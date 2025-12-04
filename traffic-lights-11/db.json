@@ -1,0 +1,19 @@
+{
+  "lights": [
+    {
+      "id": "1",
+      "color": "red",
+      "clickcount": 14
+    },
+    {
+      "id": "2",
+      "color": "yellow",
+      "clickcount": 8
+    },
+    {
+      "id": "3",
+      "color": "green",
+      "clickcount": 7
+    }
+  ]
+}
