@@ -1,0 +1,4 @@
+[build]
+  base = "traffic-lights-11"
+  publish = "dist"
+  command = "npm run build"
